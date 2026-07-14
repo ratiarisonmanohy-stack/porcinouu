@@ -12,6 +12,7 @@ const tabs = [
 const menuLinks = [
   { to: '/comptes', label: 'Comptes', icon: '🏦' },
   { to: '/categories', label: 'Catégories', icon: '🏷️' },
+  { to: '/taux', label: 'Taux de change', icon: '💱' },
   { to: '/compte', label: 'Mon compte', icon: '👤' },
 ]
 

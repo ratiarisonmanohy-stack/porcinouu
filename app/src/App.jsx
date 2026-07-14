@@ -10,6 +10,7 @@ import ChargesRecurrentes from './pages/ChargesRecurrentes'
 import Objectifs from './pages/Objectifs'
 import Comptes from './pages/Comptes'
 import Categories from './pages/Categories'
+import TauxChange from './pages/TauxChange'
 import MonCompte from './pages/MonCompte'
 
 export default function App() {
@@ -44,6 +45,7 @@ export default function App() {
           <Route path="/objectifs" element={<Objectifs />} />
           <Route path="/comptes" element={<Comptes />} />
           <Route path="/categories" element={<Categories />} />
+          <Route path="/taux" element={<TauxChange />} />
           <Route path="/compte" element={<MonCompte user={user} />} />
           <Route path="*" element={<Navigate to="/" />} />
         </Routes>
